@@ -1,0 +1,5 @@
+﻿.env
+upwork_agent.db
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
